@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intern Abroad — From India to the World</title>
+<meta name="description" content="How to land an internship in Canada, the US, or Europe as an Indian bachelor's student. Programs, visa basics, cold outreach, and what actually works.">
+<style>
+/* ── Tokens ─────────────────────────────────────────────────────────────────── */
+:root {
+  --bg:       #ffffff;
+  --bg2:      #f7f8fa;
+  --surface:  #ffffff;
+  --border:   #e8eaed;
+  --border2:  #d1d5db;
+  --text:     #111827;
+  --text2:    #6b7280;
+  --text3:    #9ca3af;
+  --accent:   #0ea5e9;
+  --accent-d: #0284c7;
+  --accent-bg:#f0f9ff;
+  --shadow-sm:0 1px 3px rgba(0,0,0,0.07), 0 0 0 1px rgba(0,0,0,0.04);
+  --shadow:   0 4px 16px rgba(0,0,0,0.08), 0 0 0 1px rgba(0,0,0,0.04);
+  --radius:   10px;
+}
+[data-theme="dark"] {
+  --bg:       #0f0f0f;
+  --bg2:      #161616;
+  --surface:  #1a1a1a;
+  --border:   #2a2a2a;
+  --border2:  #363636;
+  --text:     #e8e8e8;
+  --text2:    #9a9896;
+  --text3:    #555;
+  --accent:   #38bdf8;
+  --accent-d: #7dd3fc;
+  --accent-bg:#0c2233;
+  --shadow-sm:0 1px 3px rgba(0,0,0,0.4), 0 0 0 1px rgba(255,255,255,0.03);
+  --shadow:   0 4px 16px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.04);
+}
+
+/* ── Reset ──────────────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100vh;
+  transition: background .2s, color .2s;
+}
+
+/* ── Nav ────────────────────────────────────────────────────────────────────── */
+.nav {
+  position: sticky; top: 0; z-index: 100;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  height: 52px;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 32px;
+}
+.nav-left { display: flex; align-items: center; gap: 10px; }
+.nav-logo { font-size: 15px; font-weight: 800; letter-spacing: -0.3px; color: var(--text); text-decoration: none; }
+.nav-logo span { color: var(--accent); }
+.nav-pill {
+  font-size: 11px; font-weight: 600;
+  background: var(--accent-bg); color: var(--accent);
+  border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+  border-radius: 999px; padding: 2px 10px;
+}
+.nav-right { display: flex; align-items: center; gap: 12px; }
+.nav-link { font-size: 13px; color: var(--text2); text-decoration: none; transition: color .15s; }
+.nav-link:hover { color: var(--text); }
+.theme-btn {
+  width: 32px; height: 32px; border-radius: 8px;
+  border: 1px solid var(--border); background: none;
+  cursor: pointer; font-size: 15px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text2); transition: all .15s;
+}
+.theme-btn:hover { background: var(--bg2); }
+
+/* ── Hero ───────────────────────────────────────────────────────────────────── */
+.hero {
+  max-width: 860px; margin: 0 auto;
+  padding: 80px 32px 64px;
+  text-align: center;
+}
+.hero-eyebrow {
+  font-size: 13px; font-weight: 600; letter-spacing: 0.6px;
+  text-transform: uppercase; color: var(--accent);
+  margin-bottom: 20px;
+}
+.hero-title {
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+  color: var(--text);
+  margin-bottom: 24px;
+}
+.hero-title .gradient {
+  background: linear-gradient(120deg, #0ea5e9 0%, #6366f1 50%, #ec4899 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-sub {
+  font-size: 18px; color: var(--text2); line-height: 1.65;
+  max-width: 640px; margin: 0 auto 36px;
+}
+.hero-stats {
+  display: flex; gap: 32px; justify-content: center;
+  flex-wrap: wrap; font-size: 13px; color: var(--text3);
+  margin-bottom: 48px;
+}
+.hero-stats b { color: var(--text2); font-weight: 600; }
+.hero-cta-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn-primary {
+  background: var(--accent); color: #fff; border: none;
+  padding: 12px 24px; border-radius: 8px;
+  font-size: 14px; font-weight: 600; cursor: pointer;
+  text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+  transition: background .15s, transform .1s;
+}
+.btn-primary:hover { background: var(--accent-d); transform: translateY(-1px); }
+.btn-outline {
+  background: transparent; color: var(--text2);
+  border: 1px solid var(--border2);
+  padding: 12px 24px; border-radius: 8px;
+  font-size: 14px; font-weight: 500; cursor: pointer;
+  text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+  transition: all .15s;
+}
+.btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ── Section nav pills ──────────────────────────────────────────────────────── */
+.section-nav {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg2);
+  padding: 0 32px;
+  display: flex; gap: 0; overflow-x: auto;
+  scrollbar-width: none;
+}
+.section-nav::-webkit-scrollbar { display: none; }
+.snav-item {
+  padding: 14px 18px;
+  font-size: 13px; font-weight: 500;
+  color: var(--text2); text-decoration: none;
+  white-space: nowrap; border-bottom: 2px solid transparent;
+  transition: color .15s, border-color .15s;
+  display: flex; align-items: center; gap: 6px;
+}
+.snav-item:hover { color: var(--text); }
+.snav-item.active { color: var(--accent); border-bottom-color: var(--accent); }
+.snav-count {
+  font-size: 10px; font-weight: 700;
+  background: var(--bg); border: 1px solid var(--border);
+  border-radius: 999px; padding: 1px 6px; color: var(--text3);
+}
+
+/* ── Main layout ────────────────────────────────────────────────────────────── */
+.main { max-width: 1060px; margin: 0 auto; padding: 56px 32px 100px; }
+
+/* ── Section ────────────────────────────────────────────────────────────────── */
+.section { margin-bottom: 72px; }
+.section-header { margin-bottom: 28px; }
+.section-label {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.8px;
+  text-transform: uppercase; color: var(--accent);
+  margin-bottom: 8px;
+}
+.section-title {
+  font-size: 26px; font-weight: 800; letter-spacing: -0.5px;
+  color: var(--text); margin-bottom: 8px;
+  display: flex; align-items: center; gap: 10px;
+}
+.section-sub { font-size: 15px; color: var(--text2); line-height: 1.55; max-width: 680px; }
+
+/* ── Program cards ──────────────────────────────────────────────────────────── */
+.cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex; flex-direction: column; gap: 12px;
+  transition: box-shadow .15s, border-color .15s, transform .1s;
+  position: relative;
+}
+.card:hover { box-shadow: var(--shadow); border-color: var(--border2); transform: translateY(-1px); }
+
+.card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.card-flag { font-size: 24px; line-height: 1; flex-shrink: 0; }
+.card-badges { display: flex; gap: 6px; flex-wrap: wrap; }
+.badge {
+  font-size: 10px; font-weight: 600; padding: 2px 8px;
+  border-radius: 4px; border: 1px solid; flex-shrink: 0;
+  white-space: nowrap;
+}
+.badge.research  { background:#eff6ff; color:#3b82f6; border-color:#bfdbfe; }
+.badge.tech      { background:#f0fdf4; color:#16a34a; border-color:#bbf7d0; }
+.badge.quant     { background:#faf5ff; color:#9333ea; border-color:#e9d5ff; }
+.badge.govt      { background:#fff7ed; color:#ea580c; border-color:#fed7aa; }
+.badge.startup   { background:#fef2f2; color:#dc2626; border-color:#fecaca; }
+.badge.visa      { background:#f0f9ff; color:#0284c7; border-color:#bae6fd; }
+.badge.stipend   { background:#f0fdf4; color:#15803d; border-color:#bbf7d0; }
+[data-theme="dark"] .badge.research { background:#1e3a5f33; color:#60a5fa; border-color:#1e3a5f88; }
+[data-theme="dark"] .badge.tech     { background:#14532d33; color:#4ade80; border-color:#14532d88; }
+[data-theme="dark"] .badge.quant    { background:#4c1d9533; color:#c084fc; border-color:#4c1d9588; }
+[data-theme="dark"] .badge.govt     { background:#7c2d1233; color:#fb923c; border-color:#7c2d1288; }
+[data-theme="dark"] .badge.startup  { background:#7f1d1d33; color:#f87171; border-color:#7f1d1d88; }
+[data-theme="dark"] .badge.visa     { background:#0c4a6e33; color:#38bdf8; border-color:#0c4a6e88; }
+[data-theme="dark"] .badge.stipend  { background:#14532d33; color:#86efac; border-color:#14532d88; }
+
+.card-name { font-size: 15px; font-weight: 700; color: var(--text); line-height: 1.3; }
+.card-desc { font-size: 13px; color: var(--text2); line-height: 1.55; flex: 1; }
+
+.card-meta { display: flex; gap: 16px; flex-wrap: wrap; }
+.meta-item { font-size: 12px; color: var(--text3); display: flex; flex-direction: column; gap: 1px; }
+.meta-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text3); }
+.meta-val { font-size: 12px; font-weight: 600; color: var(--text2); }
+
+.card-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 4px; border-top: 1px solid var(--border); }
+.card-country { font-size: 12px; color: var(--text3); }
+.card-link {
+  font-size: 12px; font-weight: 600; color: var(--accent);
+  text-decoration: none; display: flex; align-items: center; gap: 4px;
+  padding: 5px 12px; border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: 6px; background: var(--accent-bg);
+  transition: all .15s; white-space: nowrap;
+}
+.card-link:hover { background: var(--accent); color: #fff; }
+.card-link svg { width: 11px; height: 11px; }
+
+/* ── Visa cards (wider layout) ──────────────────────────────────────────────── */
+.visa-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
+.visa-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+  transition: box-shadow .15s;
+}
+.visa-card:hover { box-shadow: var(--shadow-sm); }
+.visa-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.visa-flag { font-size: 28px; }
+.visa-title { font-size: 15px; font-weight: 700; color: var(--text); }
+.visa-subtitle { font-size: 12px; color: var(--text2); }
+.visa-body { font-size: 13px; color: var(--text2); line-height: 1.6; margin-bottom: 14px; }
+.visa-tags { display: flex; gap: 6px; flex-wrap: wrap; }
+
+/* ── Tip / callout blocks ───────────────────────────────────────────────────── */
+.tip {
+  background: var(--accent-bg);
+  border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 14px 18px;
+  font-size: 14px; color: var(--text2); line-height: 1.6;
+  margin-bottom: 20px;
+  display: flex; gap: 10px;
+}
+.tip-icon { font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+.tip b { color: var(--text); }
+
+/* ── Story section ──────────────────────────────────────────────────────────── */
+.story {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 36px;
+}
+.story-head { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+.story-avatar {
+  width: 48px; height: 48px; border-radius: 50%;
+  background: linear-gradient(135deg, #0ea5e9, #6366f1);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.story-name { font-size: 15px; font-weight: 700; color: var(--text); }
+.story-role { font-size: 13px; color: var(--text2); }
+.story-body { font-size: 15px; color: var(--text2); line-height: 1.75; }
+.story-body p { margin-bottom: 16px; }
+.story-body p:last-child { margin-bottom: 0; }
+.story-body b { color: var(--text); font-weight: 600; }
+
+/* ── Outreach cards ─────────────────────────────────────────────────────────── */
+.steps { display: flex; flex-direction: column; gap: 12px; }
+.step {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  display: flex; gap: 18px; align-items: flex-start;
+}
+.step-num {
+  width: 28px; height: 28px; border-radius: 50%;
+  background: var(--accent); color: #fff;
+  font-size: 12px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 2px;
+}
+.step-title { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+.step-body { font-size: 13px; color: var(--text2); line-height: 1.55; }
+.step-body code {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  background: var(--bg2); border: 1px solid var(--border);
+  border-radius: 4px; padding: 1px 6px; font-size: 12px; color: var(--accent);
+}
+
+/* ── Resource row list ──────────────────────────────────────────────────────── */
+.res-list { display: flex; flex-direction: column; gap: 8px; }
+.res-row {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 8px; padding: 14px 18px;
+  display: flex; align-items: center; gap: 14px;
+  transition: box-shadow .15s;
+}
+.res-row:hover { box-shadow: var(--shadow-sm); }
+.res-emoji { font-size: 18px; flex-shrink: 0; }
+.res-body { flex: 1; min-width: 0; }
+.res-title { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 2px; }
+.res-sub { font-size: 12px; color: var(--text2); }
+.res-link {
+  font-size: 12px; font-weight: 600; color: var(--accent);
+  text-decoration: none; padding: 4px 10px;
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-radius: 5px; background: var(--accent-bg);
+  flex-shrink: 0; transition: all .15s;
+}
+.res-link:hover { background: var(--accent); color: #fff; }
+
+/* ── Divider ────────────────────────────────────────────────────────────────── */
+.divider { border: none; border-top: 1px solid var(--border); margin: 0 0 72px; }
+
+/* ── Footer ─────────────────────────────────────────────────────────────────── */
+.footer {
+  text-align: center; padding: 40px 32px;
+  border-top: 1px solid var(--border);
+  font-size: 13px; color: var(--text3);
+}
+.footer a { color: var(--text2); text-decoration: none; }
+.footer a:hover { color: var(--accent); }
+
+/* ── Responsive ─────────────────────────────────────────────────────────────── */
+@media (max-width: 680px) {
+  .nav { padding: 0 20px; }
+  .hero { padding: 48px 20px 40px; }
+  .hero-sub { font-size: 16px; }
+  .main { padding: 40px 20px 80px; }
+  .section-nav { padding: 0 20px; }
+  .cards-grid { grid-template-columns: 1fr; }
+  .visa-grid { grid-template-columns: 1fr; }
+  .story { padding: 24px; }
+  .hero-stats { gap: 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ── Nav ──────────────────────────────────────────────────────────────────── -->
+<nav class="nav">
+  <div class="nav-left">
+    <a class="nav-logo" href="https://bythebug.github.io/gradual/">grad<span>ual</span></a>
+    <span class="nav-pill">intern abroad</span>
+  </div>
+  <div class="nav-right">
+    <a class="nav-link" href="#programs">Programs</a>
+    <a class="nav-link" href="#companies">Companies</a>
+    <a class="nav-link" href="#visa">Visa</a>
+    <a class="nav-link" href="#outreach">Outreach</a>
+    <button class="theme-btn" id="theme-btn" title="Toggle theme">🌙</button>
+  </div>
+</nav>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<section class="hero">
+  <div class="hero-eyebrow">For Indian bachelor's students</div>
+  <h1 class="hero-title">
+    From your home country<br>
+    to a job <span class="gradient">anywhere in the world</span>
+  </h1>
+  <p class="hero-sub">
+    You're doing your bachelor's back home and you want to land an internship abroad — not after moving, but from where you are right now. This covers the full journey: finding companies that actually sponsor, getting the visa, and making yourself stand out from thousands of applicants who are already there.
+  </p>
+  <div class="hero-stats">
+    <span><b>40+</b> programs & companies</span>
+    <span><b>8</b> countries covered</span>
+    <span><b>5</b> visa types explained</span>
+    <span>Updated June 2025</span>
+  </div>
+  <div class="hero-cta-row">
+    <a class="btn-primary" href="#programs">Browse programs ↓</a>
+    <a class="btn-outline" href="#story">How I did it</a>
+  </div>
+</section>
+
+<!-- ── Section nav ───────────────────────────────────────────────────────────── -->
+<div class="section-nav">
+  <a class="snav-item" href="#programs">🎓 Research Programs <span class="snav-count">14</span></a>
+  <a class="snav-item" href="#companies">🏢 Tech Companies <span class="snav-count">15</span></a>
+  <a class="snav-item" href="#visa">🛂 Visa Guide <span class="snav-count">5</span></a>
+  <a class="snav-item" href="#outreach">📧 Cold Outreach</a>
+  <a class="snav-item" href="#profile">⭐ Your Profile</a>
+  <a class="snav-item" href="#story">✈️ My Story</a>
+</div>
+
+<!-- ── Main ──────────────────────────────────────────────────────────────────── -->
+<main class="main">
+
+  <!-- ── 1. Research Programs ─────────────────────────────────────────────── -->
+  <section class="section" id="programs">
+    <div class="section-header">
+      <div class="section-label">Structured Programs</div>
+      <h2 class="section-title">🎓 Research Internships Built for You</h2>
+      <p class="section-sub">These programs exist specifically to bring international undergrads to universities abroad. They handle visa letters, provide stipends, and give you the institutional backing that makes getting in genuinely possible.</p>
+    </div>
+
+    <div class="tip">
+      <span class="tip-icon">💡</span>
+      <span><b>Start here.</b> Research programs are dramatically easier to get than tech company internships from abroad — you don't need a referral, they expect international applicants, and many have quotas specifically for Indian students. Apply to 5–8 of these before cold-emailing companies.</span>
+    </div>
+
+    <div class="cards-grid">
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇨🇦</span>
+          <div class="card-badges"><span class="badge research">Research</span><span class="badge stipend">Paid</span></div>
+        </div>
+        <div class="card-name">MITACS Globalink Research Internship</div>
+        <div class="card-desc">The biggest structured research program for Indian undergrads going to Canada. 12 weeks at a Canadian university, working directly with a professor. ~2,700 students placed per year. One of the most competitive but also the most accessible path.</div>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Stipend</span><span class="meta-val">$10,500 CAD</span></div>
+          <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">12 weeks</span></div>
+          <div class="meta-item"><span class="meta-label">Deadline</span><span class="meta-val">Oct – Nov</span></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-country">Canada · Multiple universities</span>
+          <a class="card-link" href="https://www.mitacs.ca/our-programs/globalink-research-internship-students/" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇩🇪</span>
+          <div class="card-badges"><span class="badge research">Research</span><span class="badge stipend">Paid</span></div>
+        </div>
+        <div class="card-name">DAAD RISE — Research Internships in Science and Engineering</div>
+        <div class="card-desc">German Academic Exchange Service research program placing international undergrads at German universities and research institutes. STEM focused. One of the best paths into Germany's research ecosystem, which is genuinely world-class.</div>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Stipend</span><span class="meta-val">~€750/month</span></div>
+          <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">2–3 months</span></div>
+          <div class="meta-item"><span class="meta-label">Deadline</span><span class="meta-val">Nov – Dec</span></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-country">Germany · Multiple institutions</span>
+          <a class="card-link" href="https://www.daad.de/en/the-daad/what-we-do/scholarships/scholarship-database/?pg=3" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇫🇷</span>
+          <div class="card-badges"><span class="badge research">Research</span><span class="badge stipend">Paid</span></div>
+        </div>
+        <div class="card-name">Charpak Lab Scholarship</div>
+        <div class="card-desc">French government scholarship for Indian students to do research internships at French universities and labs. Named after Nobel laureate Georges Charpak. Strong in physics, chemistry, and engineering. Also covers short-term projects.</div>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Stipend</span><span class="meta-val">€700/month</span></div>
+          <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">2–6 months</span></div>
+          <div class="meta-item"><span class="meta-label">Deadline</span><span class="meta-val">Jan – Feb</span></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-country">France · Multiple universities</span>
+          <a class="card-link" href="https://www.inde.campusfrance.org/charpak-lab-scholarship" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇯🇵</span>
+          <div class="card-badges"><span class="badge research">Research</span><span class="badge stipend">Paid</span></div>
+        </div>
+        <div class="card-name">OIST Research Internship Program</div>
+        <div class="card-desc">Okinawa Institute of Science and Technology — one of the most international research institutes in Japan. Fully funded. Small cohorts, excellent mentorship. Great for biology, neuroscience, math, and CS. English-only environment.</div>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Stipend</span><span class="meta-val">¥2,400/day</span></div>
+          <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">2–3 months</span></div>
+          <div class="meta-item"><span class="meta-label">Deadline</span><span class="meta-val">Feb</span></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-country">Japan · OIST, Okinawa</span>
+          <a class="card-link" href="https://www.oist.jp/research-internship" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇨🇭</span>
+          <div class="card-badges"><span class="badge research">Research</span><span class="badge stipend">Paid</span></div>
+        </div>
+        <div class="card-name">ETH Zurich Student Summer Research Fellowship</div>
+        <div class="card-desc">8–10 weeks of research at ETH Zurich — one of the top 10 universities in the world. Competitive but accessible from India. Strong in CS, robotics, materials. Switzerland is expensive but the stipend covers it.</div>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Stipend</span><span class="meta-val">CHF 1,590/month</span></div>
+          <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">8–10 weeks</span></div>
+          <div class="meta-item"><span class="meta-label">Deadline</span><span class="meta-val">Dec – Jan</span></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-country">Switzerland · ETH Zurich</span>
+          <a class="card-link" href="https://inf.ethz.ch/studies/summer-research-fellowship.html" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇨🇭</span>
+          <div class="card-badges"><span class="badge research">Research</span><span class="badge stipend">Paid</span></div>
+        </div>
+        <div class="card-name">CERN Summer Student Programme</div>
+        <div class="card-desc">8 weeks at CERN in Geneva. Particle physics + computing + engineering. One of the most unique research environments that exists. Lecture series, hands-on projects, and working alongside scientists from 100+ countries.</div>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Stipend</span><span class="meta-val">CHF 90/day</span></div>
+          <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">8 weeks</span></div>
+          <div class="meta-item"><span class="meta-label">Deadline</span><span class="meta-val">Jan</span></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-country">Switzerland · Geneva</span>
+          <a class="card-link" href="https://home.cern/summer-student-programme" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇺🇸</span>
+          <div class="card-badges"><span class="badge govt">Govt-backed</span><span class="badge stipend">Paid</span></div>
+        </div>
+        <div class="card-name">SN Bose Scholars Program</div>
+        <div class="card-desc">Indo-US program placing Indian undergrads at top US universities for 8 weeks of summer research. STEM only. Named after Satyendra Nath Bose. One of the most direct pathways from India to US research labs with full support.</div>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Stipend</span><span class="meta-val">$2,400 + travel</span></div>
+          <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">8 weeks</span></div>
+          <div class="meta-item"><span class="meta-label">Deadline</span><span class="meta-val">Oct – Nov</span></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-country">USA · Multiple universities</span>
+          <a class="card-link" href="https://www.iusstf.org/program/sn-bose-scholars-program" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇺🇸</span>
+          <div class="card-badges"><span class="badge govt">Govt-backed</span><span class="badge stipend">Paid</span></div>
+        </div>
+        <div class="card-name">Viterbi India Program (IUSSTF)</div>
+        <div class="card-desc">Indo-US forum program placing Indian undergrads at USC Viterbi School of Engineering for 8 weeks. Engineering and CS focused. Small cohort (~15 students/year), meaning your odds are better than most programs this prestigious.</div>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Stipend</span><span class="meta-val">$2,800 + travel</span></div>
+          <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">8 weeks</span></div>
+          <div class="meta-item"><span class="meta-label">Deadline</span><span class="meta-val">Jan – Feb</span></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-country">USA · USC, Los Angeles</span>
+          <a class="card-link" href="https://www.iusstf.org/program/iusstf-viterbi-program" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🌍</span>
+          <div class="card-badges"><span class="badge govt">Worldwide</span><span class="badge stipend">Paid</span></div>
+        </div>
+        <div class="card-name">IAESTE — International Internships for Science and Engineering</div>
+        <div class="card-desc">80+ countries, 4,000+ placements per year. Engineering, science, IT, and architecture. Apply through your local IAESTE chapter in India (IITs, NITs, and many other institutions are members). One of the most underrated paths abroad.</div>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Stipend</span><span class="meta-val">Varies by country</span></div>
+          <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">4–52 weeks</span></div>
+          <div class="meta-item"><span class="meta-label">Deadline</span><span class="meta-val">Dec – Jan</span></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-country">Worldwide · 80+ countries</span>
+          <a class="card-link" href="https://iaeste.org/students/how-to-apply/" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇺🇸</span>
+          <div class="card-badges"><span class="badge research">Research</span><span class="badge stipend">Paid</span></div>
+        </div>
+        <div class="card-name">Amgen Scholars Program</div>
+        <div class="card-desc">Summer research in biology and biotech at top universities (MIT, Caltech, Columbia, and universities in Europe and Asia). For students interested in pharma, biotech, life sciences. Comes with a strong alumni network.</div>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Stipend</span><span class="meta-val">$4,500 (US)</span></div>
+          <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">8–10 weeks</span></div>
+          <div class="meta-item"><span class="meta-label">Deadline</span><span class="meta-val">Jan – Feb</span></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-country">USA / Europe / Asia</span>
+          <a class="card-link" href="https://amgenscholars.com/" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇸🇬</span>
+          <div class="card-badges"><span class="badge research">Research</span><span class="badge stipend">Paid</span></div>
+        </div>
+        <div class="card-name">NTU URECA (Undergraduate Research Experience)</div>
+        <div class="card-desc">Nanyang Technological University's research program. Open to international students for semester-long projects. Singapore is one of the easiest countries for Indian students to get a visa to — and it's a major tech hub for Southeast Asia.</div>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Stipend</span><span class="meta-val">SGD 800/month</span></div>
+          <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">1 semester</span></div>
+          <div class="meta-item"><span class="meta-label">Deadline</span><span class="meta-val">Semester-based</span></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-country">Singapore · NTU</span>
+          <a class="card-link" href="https://www.ntu.edu.sg/education/undergraduate-research-programme" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇸🇪</span>
+          <div class="card-badges"><span class="badge research">Research</span><span class="badge stipend">Paid</span></div>
+        </div>
+        <div class="card-name">Erasmus+ Traineeships</div>
+        <div class="card-desc">EU-funded program for internships across Europe. Indian students at universities with Erasmus+ partnerships can apply. Check if your university has bilateral agreements — many IITs and NITs do. Covers stipend + travel + visa support.</div>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Stipend</span><span class="meta-val">€300–600/month</span></div>
+          <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">2–12 months</span></div>
+          <div class="meta-item"><span class="meta-label">Deadline</span><span class="meta-val">Via your university</span></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-country">Europe · 30+ countries</span>
+          <a class="card-link" href="https://erasmus-plus.ec.europa.eu/" target="_blank" rel="noopener">Learn more <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇺🇸</span>
+          <div class="card-badges"><span class="badge research">Research</span><span class="badge stipend">Paid</span></div>
+        </div>
+        <div class="card-name">Caltech SURF (Summer Undergraduate Research Fellowships)</div>
+        <div class="card-desc">10 weeks of research at Caltech. Accepts international undergrads. Very competitive — but Caltech is smaller than most schools so if your research area matches a professor's lab, your odds are better than at a larger university.</div>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Stipend</span><span class="meta-val">$6,500</span></div>
+          <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">10 weeks</span></div>
+          <div class="meta-item"><span class="meta-label">Deadline</span><span class="meta-val">Feb</span></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-country">USA · Caltech, Pasadena</span>
+          <a class="card-link" href="https://www.surf.caltech.edu/" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇩🇪</span>
+          <div class="card-badges"><span class="badge research">Research</span><span class="badge stipend">Paid</span></div>
+        </div>
+        <div class="card-name">Max Planck Institute Internships</div>
+        <div class="card-desc">Max Planck has 80+ institutes across Germany, many with open internship programs for undergrads. CS, AI, biology, chemistry, physics. Some institutes (like MPI-IS in Tübingen) are world leaders in robotics and machine learning.</div>
+        <div class="card-meta">
+          <div class="meta-item"><span class="meta-label">Stipend</span><span class="meta-val">€800–1,000/month</span></div>
+          <div class="meta-item"><span class="meta-label">Duration</span><span class="meta-val">2–6 months</span></div>
+          <div class="meta-item"><span class="meta-label">Deadline</span><span class="meta-val">Rolling</span></div>
+        </div>
+        <div class="card-foot">
+          <span class="card-country">Germany · 80+ institutes</span>
+          <a class="card-link" href="https://www.mpg.de/internships" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ── 2. Tech Companies ─────────────────────────────────────────────────── -->
+  <section class="section" id="companies">
+    <div class="section-header">
+      <div class="section-label">Industry Internships</div>
+      <h2 class="section-title">🏢 Tech Companies That Actually Sponsor</h2>
+      <p class="section-sub">Most companies won't sponsor a visa for a 3-month intern. These ones do — either because they have offices where the work permit is simpler, or because they've built international intern pipelines. Focus your energy here.</p>
+    </div>
+
+    <div class="tip">
+      <span class="tip-icon">⚠️</span>
+      <span><b>The honest truth:</b> US companies have historically been hard for Indian undergrads to intern at without a US university enrollment (J-1 requires a sponsor). Canada, UK, Germany, and Singapore are meaningfully easier. Most of the companies below have offices in those countries — apply to those locations, not the US HQ.</span>
+    </div>
+
+    <div class="cards-grid">
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇨🇦</span>
+          <div class="card-badges"><span class="badge tech">Big Tech</span><span class="badge visa">Sponsors Visa</span></div>
+        </div>
+        <div class="card-name">Google — Waterloo & Toronto</div>
+        <div class="card-desc">Google's Canadian offices actively hire interns and have a well-established co-op pipeline. Canada's co-op work permit is the smoothest visa path for Indian students. Apply to the Toronto or Waterloo office specifically — not Mountain View.</div>
+        <div class="card-foot">
+          <span class="card-country">Canada · SWE Intern</span>
+          <a class="card-link" href="https://careers.google.com/jobs/results/?degree=BACHELORS&employment_type=INTERN&location=Canada" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇨🇦</span>
+          <div class="card-badges"><span class="badge tech">Big Tech</span><span class="badge visa">Sponsors Visa</span></div>
+        </div>
+        <div class="card-name">Shopify — Ottawa & Toronto</div>
+        <div class="card-desc">One of the most international intern programs in Canada. Shopify specifically runs a Dev Degree co-op program and hires heavily from outside Canada. Remote-friendly culture, strong engineering, and Canada's co-op permit makes the visa process clean.</div>
+        <div class="card-foot">
+          <span class="card-country">Canada · SWE / Data / Design</span>
+          <a class="card-link" href="https://www.shopify.com/careers/internships" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇨🇦</span>
+          <div class="card-badges"><span class="badge tech">Big Tech</span><span class="badge visa">Sponsors Visa</span></div>
+        </div>
+        <div class="card-name">Amazon — Vancouver</div>
+        <div class="card-desc">Amazon's Vancouver office is one of the largest tech employers in Canada and hires internationally. AWS, Alexa, advertising, and more. The Canadian co-op work permit gives you a clean legal path as a student on a work placement.</div>
+        <div class="card-foot">
+          <span class="card-country">Canada · SWE / Cloud / ML</span>
+          <a class="card-link" href="https://amazon.jobs/en/teams/internships-for-students" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇬🇧</span>
+          <div class="card-badges"><span class="badge tech">Big Tech</span><span class="badge visa">Sponsors Visa</span></div>
+        </div>
+        <div class="card-name">Google DeepMind — London</div>
+        <div class="card-desc">Research internships in AI and ML at DeepMind's London headquarters. UK Skilled Worker visa and sponsored internship routes exist. Highly competitive but the most direct path into frontier AI research from India without a US degree.</div>
+        <div class="card-foot">
+          <span class="card-country">UK · Research / ML</span>
+          <a class="card-link" href="https://deepmind.google/about/careers/" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇬🇧</span>
+          <div class="card-badges"><span class="badge quant">Quant</span><span class="badge visa">Sponsors Visa</span></div>
+        </div>
+        <div class="card-name">Jane Street — London</div>
+        <div class="card-desc">Top quantitative trading firm. London office actively hires international interns — better odds than NYC for non-US students. Trading, software, research roles. Pays extremely well. Worth applying even if you think you're not ready.</div>
+        <div class="card-foot">
+          <span class="card-country">UK · Quant / SWE / Research</span>
+          <a class="card-link" href="https://www.janestreet.com/work-at-jane-street/apply/" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇮🇪</span>
+          <div class="card-badges"><span class="badge tech">Tech</span><span class="badge visa">Sponsors Visa</span></div>
+        </div>
+        <div class="card-name">Stripe — Dublin</div>
+        <div class="card-desc">Stripe's Dublin office is large and hires international interns. Ireland has a straightforward work permit process, and Dublin is the European HQ for most major US tech companies. Great engineering culture, interesting infrastructure problems.</div>
+        <div class="card-foot">
+          <span class="card-country">Ireland · SWE / Infra</span>
+          <a class="card-link" href="https://stripe.com/jobs/listing" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇬🇧</span>
+          <div class="card-badges"><span class="badge quant">Quant</span><span class="badge visa">Sponsors Visa</span></div>
+        </div>
+        <div class="card-name">Palantir — London</div>
+        <div class="card-desc">Forward Deployed Software Engineer (FDSE) internship in London. Palantir's London office is one of their largest and hires internationally. Unusual internship — more consulting-engineering hybrid than pure coding. Sponsors Tier 5 for interns.</div>
+        <div class="card-foot">
+          <span class="card-country">UK · FDSE / SWE</span>
+          <a class="card-link" href="https://www.palantir.com/careers/" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇳🇱</span>
+          <div class="card-badges"><span class="badge tech">Tech</span><span class="badge visa">Sponsors Visa</span></div>
+        </div>
+        <div class="card-name">Booking.com — Amsterdam</div>
+        <div class="card-desc">One of the most internationally diverse tech companies in Europe. Amsterdam headquarters. Actively hires international interns, has an established relocation support process, and the Dutch highly skilled migrant permit is one of Europe's fastest.</div>
+        <div class="card-foot">
+          <span class="card-country">Netherlands · SWE / Data / ML</span>
+          <a class="card-link" href="https://jobs.booking.com/careers" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇸🇪</span>
+          <div class="card-badges"><span class="badge tech">Tech</span><span class="badge visa">Sponsors Visa</span></div>
+        </div>
+        <div class="card-name">Spotify — Stockholm</div>
+        <div class="card-desc">Internships at Spotify's Stockholm HQ. Sweden has a clear internship permit path and Spotify has hired Indian interns. Strong in backend, data, and ML infra. Sweden's quality of life and salary levels are extremely high.</div>
+        <div class="card-foot">
+          <span class="card-country">Sweden · SWE / Data / ML</span>
+          <a class="card-link" href="https://www.lifeatspotify.com/jobs" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇸🇬</span>
+          <div class="card-badges"><span class="badge tech">Big Tech</span><span class="badge visa">Sponsors Visa</span></div>
+        </div>
+        <div class="card-name">Meta — Singapore</div>
+        <div class="card-desc">Meta's APAC headquarters. Hires software engineering interns from India. Singapore's Employment Pass and S Pass are accessible, processing is fast, and Singapore's tech scene rivals London or Dublin for quality of companies and comp.</div>
+        <div class="card-foot">
+          <span class="card-country">Singapore · SWE / Infrastructure</span>
+          <a class="card-link" href="https://www.metacareers.com/jobs/?q=intern&offices[0]=Singapore" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇩🇪</span>
+          <div class="card-badges"><span class="badge tech">Tech</span><span class="badge visa">Sponsors Visa</span></div>
+        </div>
+        <div class="card-name">SAP — Walldorf / Berlin</div>
+        <div class="card-desc">SAP runs a large internship program in Germany and is well-practiced at hiring Indian students. Germany has a specific work and holiday visa, and SAP's process for intern work permits is established. Strongest in backend, enterprise software, cloud.</div>
+        <div class="card-foot">
+          <span class="card-country">Germany · SWE / Cloud / Data</span>
+          <a class="card-link" href="https://jobs.sap.com/search/?createNewAlert=false&q=intern&locationsId=&optionsFacetsDD_lang=&optionsFacetsDD_department=Internship" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇨🇭</span>
+          <div class="card-badges"><span class="badge quant">Quant</span><span class="badge visa">Sponsors Visa</span></div>
+        </div>
+        <div class="card-name">Google Zurich / Two Sigma / Optiver</div>
+        <div class="card-desc">Switzerland and Netherlands have some of the most internationally open tech and quant scenes in Europe. Google Zurich is one of their largest engineering offices. Two Sigma Amsterdam and Optiver Amsterdam actively hire Indian interns for quant research roles.</div>
+        <div class="card-foot">
+          <span class="card-country">CH / NL · Quant / SWE</span>
+          <a class="card-link" href="https://careers.google.com/locations/zurich/" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇨🇦</span>
+          <div class="card-badges"><span class="badge tech">Tech</span><span class="badge visa">Sponsors Visa</span></div>
+        </div>
+        <div class="card-name">Cohere / Vector Institute — Toronto</div>
+        <div class="card-desc">Toronto has become a major AI hub — Cohere, Layer6, Borealis AI, and the Vector Institute all hire international ML/AI interns. Canada's AI ecosystem is deep and the visa path (co-op work permit or working holiday) is one of the most accessible for Indians.</div>
+        <div class="card-foot">
+          <span class="card-country">Canada · ML / AI Research</span>
+          <a class="card-link" href="https://cohere.com/careers" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🇬🇧</span>
+          <div class="card-badges"><span class="badge startup">Startup</span><span class="badge visa">Sponsors Visa</span></div>
+        </div>
+        <div class="card-name">Wayve / Waymo Europe — London</div>
+        <div class="card-desc">Wayve (autonomous driving startup, Softbank-backed) and Waymo's European operations are both in London. If you're in robotics or perception, UK tech companies like these are actively hiring internationally. The UK Graduate Route visa also opens doors post-degree.</div>
+        <div class="card-foot">
+          <span class="card-country">UK · Robotics / AV / Perception</span>
+          <a class="card-link" href="https://wayve.ai/careers/" target="_blank" rel="noopener">Apply <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <span class="card-flag">🌍</span>
+          <div class="card-badges"><span class="badge tech">Any Company</span></div>
+        </div>
+        <div class="card-name">LinkedIn + "intern" + "visa sponsorship" + [country]</div>
+        <div class="card-desc">The real meta-skill: search LinkedIn Jobs for "software intern" in Canada, Germany, or Singapore with the "visa sponsorship" filter on. Hundreds of companies aren't on any list but will sponsor if you're strong. New listings go up in Aug–Oct for the following summer.</div>
+        <div class="card-foot">
+          <span class="card-country">Worldwide</span>
+          <a class="card-link" href="https://www.linkedin.com/jobs/search/?keywords=software+engineer+intern&f_WT=1" target="_blank" rel="noopener">Search <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L10 2M5 2h5v5"/></svg></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ── 3. Visa ───────────────────────────────────────────────────────────── -->
+  <section class="section" id="visa">
+    <div class="section-header">
+      <div class="section-label">Visa Guide</div>
+      <h2 class="section-title">🛂 Visa Types — What You Actually Need to Know</h2>
+      <p class="section-sub">You don't need to become a visa expert. You need to know which permit applies to your target country, what the company needs to do, and what you need to prepare. Here's each one in plain English.</p>
+    </div>
+
+    <div class="tip">
+      <span class="tip-icon">📌</span>
+      <span><b>Key insight:</b> Canada and Germany are the two countries with the cleanest visa paths for Indian intern applicants right now. The US (J-1) is doable but requires your company to use a third-party sponsor organization — many companies skip this for interns. Start with Canada or Europe.</span>
+    </div>
+
+    <div class="visa-grid">
+
+      <div class="visa-card">
+        <div class="visa-head">
+          <span class="visa-flag">🇨🇦</span>
+          <div>
+            <div class="visa-title">Canada Co-op Work Permit</div>
+            <div class="visa-subtitle">The best option for most Indian students</div>
+          </div>
+        </div>
+        <div class="visa-body">Issued to students enrolled in a co-op or internship program at a Canadian institution — but increasingly, Indian university students can get it if the Canadian company provides an offer letter and the internship is part of your degree. Processing time: 2–8 weeks. Cost: CAD $155. The company does NOT need to go through an LMIA (labour market test) for co-ops.</div>
+        <div class="visa-tags">
+          <span class="badge visa">No LMIA needed</span>
+          <span class="badge stipend">2–8 week processing</span>
+        </div>
+      </div>
+
+      <div class="visa-card">
+        <div class="visa-head">
+          <span class="visa-flag">🇺🇸</span>
+          <div>
+            <div class="visa-title">J-1 Exchange Visitor Visa</div>
+            <div class="visa-subtitle">US internships — requires a sponsor org</div>
+          </div>
+        </div>
+        <div class="visa-body">The standard US intern visa. Requires a J-1 program sponsor (a third-party org like Cultural Vistas, CIEE, or Intrax) in addition to your company. Many companies don't support J-1 for interns because of the extra admin. If a company says yes to you, they'll handle the DS-2019 form — you then apply for the J-1 at a US consulate in India. Processing: 3–6 weeks. Cost: ~$200–400 in sponsor fees.</div>
+        <div class="visa-tags">
+          <span class="badge govt">Needs sponsor org</span>
+          <span class="badge startup">3–6 week processing</span>
+        </div>
+      </div>
+
+      <div class="visa-card">
+        <div class="visa-head">
+          <span class="visa-flag">🇬🇧</span>
+          <div>
+            <div class="visa-title">UK Tier 5 Temporary Worker</div>
+            <div class="visa-subtitle">For employer-sponsored UK internships</div>
+          </div>
+        </div>
+        <div class="visa-body">The UK Tier 5 (Government Authorised Exchange) visa covers structured work experience. Your employer needs to be a licensed sponsor, or work through a GAE scheme operator. Many large UK tech companies (Google, Palantir, DeepMind) are licensed sponsors. Processing: 3 weeks. Cost: £298 + healthcare surcharge. Valid for up to 24 months for internships.</div>
+        <div class="visa-tags">
+          <span class="badge visa">Employer must be licensed</span>
+          <span class="badge stipend">3 week processing</span>
+        </div>
+      </div>
+
+      <div class="visa-card">
+        <div class="visa-head">
+          <span class="visa-flag">🇩🇪</span>
+          <div>
+            <div class="visa-title">German Internship Visa (§17 AufenthG)</div>
+            <div class="visa-subtitle">For mandatory internships as part of your degree</div>
+          </div>
+        </div>
+        <div class="visa-body">Germany has a specific visa for internships that are a mandatory part of a foreign degree. If your college requires an industrial training or internship credit, you qualify. You'll need: offer letter, enrollment certificate, proof the internship is mandatory, and your financial means. Processing at the German consulate in India: 4–8 weeks. Germany is straightforward if your paperwork is clean.</div>
+        <div class="visa-tags">
+          <span class="badge govt">Degree-mandatory required</span>
+          <span class="badge startup">4–8 week processing</span>
+        </div>
+      </div>
+
+      <div class="visa-card">
+        <div class="visa-head">
+          <span class="visa-flag">🇸🇬</span>
+          <div>
+            <div class="visa-title">Singapore Training Employment Pass</div>
+            <div class="visa-subtitle">Easiest Asian country for Indian interns</div>
+          </div>
+        </div>
+        <div class="visa-body">Singapore's Training Employment Pass (TEP) is issued to foreigners doing practical training attached to their overseas studies. Valid up to 6 months. Your employer applies through the Ministry of Manpower online. Processing: 3–5 weeks. Singapore is fast, predictable, and English-first — and many Indian professionals already work there, making community support easy.</div>
+        <div class="visa-tags">
+          <span class="badge visa">Employer applies for you</span>
+          <span class="badge stipend">3–5 week processing</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ── 4. Cold Outreach ──────────────────────────────────────────────────── -->
+  <section class="section" id="outreach">
+    <div class="section-header">
+      <div class="section-label">Getting In Without a Network</div>
+      <h2 class="section-title">📧 Cold Outreach That Actually Works</h2>
+      <p class="section-sub">You don't have alumni at Google London. You don't know anyone in Canada. That's fine — cold outreach works if you do it right. Here's the playbook that gets replies from professors and hiring managers who don't know you.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div>
+          <div class="step-title">Find the right person, not the right company</div>
+          <div class="step-body">For research internships: email the professor directly. For company internships: find the hiring manager or team lead on LinkedIn, not HR. HR at big companies rarely responds to cold emails. A team lead who's been meaning to find an intern will.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div>
+          <div class="step-title">Keep it under 100 words. Prove you did homework in sentence 1.</div>
+          <div class="step-body">Bad: <code>I am a third-year student passionate about computer science and would love to intern at your company.</code> Good: <code>I read your 2024 paper on diffusion policy for manipulation and tried replicating the table-setting task in MuJoCo — I got to 70% success rate. I'd love to talk about doing a summer project extending this.</code> One specific detail beats three paragraphs of enthusiasm.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div>
+          <div class="step-title">Send 40, not 4</div>
+          <div class="step-body">A 5% response rate is good for cold outreach. That means you need to contact 40 people to get 2 conversations. Most students send 4 emails, get 0 replies, and conclude cold outreach doesn't work. Build a tracking sheet. Send 8–10 emails per week for a month.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div>
+          <div class="step-title">Follow up once, after 7 days</div>
+          <div class="step-body">One follow-up is professional. Two is pushy. Your follow-up should add something: <code>Following up on my email from last week — I wanted to share a short demo of the project I mentioned.</code> A link to something you built converts follow-ups into conversations.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">5</div>
+        <div>
+          <div class="step-title">Use LinkedIn for signal, not for connection requests</div>
+          <div class="step-body">Don't send connection requests to people you're cold-emailing — it looks like you're collecting connections. Instead, use LinkedIn to find their email (check their university profile, GitHub, or personal site), understand what they're working on, and find the right angle for your email. Then email.</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top: 24px;">
+      <div class="tip">
+        <span class="tip-icon">📖</span>
+        <span><b>The best resource on this:</b> <a href="https://matt.might.net/articles/how-to-email/" target="_blank" rel="noopener" style="color:var(--accent);">How to Email a Research Supervisor</a> by Matt Might. Written for academic outreach but applies directly to any cold email to a technical person. Read it before you write a single cold email.</span>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ── 5. Profile ────────────────────────────────────────────────────────── -->
+  <section class="section" id="profile">
+    <div class="section-header">
+      <div class="section-label">Standing Out From Abroad</div>
+      <h2 class="section-title">⭐ Making Your Profile Competitive</h2>
+      <p class="section-sub">You're competing with people who are already physically there. Here's how to close the gap with things you can do from your room in India.</p>
+    </div>
+
+    <div class="res-list">
+      <div class="res-row">
+        <span class="res-emoji">🔨</span>
+        <div class="res-body">
+          <div class="res-title">Build something real and put it on GitHub</div>
+          <div class="res-sub">Not tutorial clones. A project with a README, a demo video or live link, and actual usage. One good project outweighs 10 mediocre ones. This is the single highest-leverage thing you can do.</div>
+        </div>
+      </div>
+      <div class="res-row">
+        <span class="res-emoji">🌐</span>
+        <div class="res-body">
+          <div class="res-title">Contribute to open source projects used by your target company</div>
+          <div class="res-sub">A merged PR to a repo that a company maintains or uses is a direct signal. Check what frameworks your target companies use and find a good first issue. Even documentation improvements get you on maintainers' radar.</div>
+        </div>
+      </div>
+      <div class="res-row">
+        <span class="res-emoji">🏆</span>
+        <div class="res-body">
+          <div class="res-title">Competitive programming — LeetCode 200+ mediums, Codeforces 1600+</div>
+          <div class="res-sub">For tech company interviews (especially FAANG and quant), DSA is the filter. If you want Google Canada or Jane Street London, you need to clear the coding screen. Codeforces and LeetCode are the same globally — this is the most location-independent skill you can build.</div>
+        </div>
+      </div>
+      <div class="res-row">
+        <span class="res-emoji">📄</span>
+        <div class="res-body">
+          <div class="res-title">Get a paper, poster, or course project that you can cite</div>
+          <div class="res-sub">For research internships, a published paper (even a workshop paper or ArXiv preprint) changes how professors perceive you. A research project with a clear question, method, and results — even unfinished — is worth more than GPA alone.</div>
+        </div>
+      </div>
+      <div class="res-row">
+        <span class="res-emoji">🌍</span>
+        <div class="res-body">
+          <div class="res-title">Get a first international experience, even a small one</div>
+          <div class="res-sub">Attending an international conference, hackathon, or online program creates a proof point that you can work in an international setting. MITACS, DAAD, or even a virtual research internship is evidence you've done this before — which makes the next company more comfortable saying yes.</div>
+        </div>
+      </div>
+      <div class="res-row">
+        <span class="res-emoji">✍️</span>
+        <div class="res-body">
+          <div class="res-title">Write about what you're building — publicly</div>
+          <div class="res-sub">A blog post, LinkedIn article, or Twitter/X thread about a problem you solved gets found by hiring managers who searched for that topic. One post that ranks for "implementing diffusion policy in PyTorch" can directly generate a recruiter message. Write what you know.</div>
+        </div>
+      </div>
+      <div class="res-row">
+        <span class="res-emoji">🎓</span>
+        <div class="res-body">
+          <div class="res-title">Use your professors as warm introductions</div>
+          <div class="res-sub">If your professor has international collaborators, ask them to introduce you. A "this is one of my strong students, could you meet with them?" email from a professor gets a reply rate that's 10x what a cold email from a student gets. Most students never ask.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ── 6. Story ──────────────────────────────────────────────────────────── -->
+  <section class="section" id="story">
+    <div class="section-header">
+      <div class="section-label">Personal Story</div>
+      <h2 class="section-title">✈️ From India to Canada — What I Actually Did</h2>
+    </div>
+    <div class="story">
+      <div class="story-head">
+        <div class="story-avatar">✈️</div>
+        <div>
+          <div class="story-name">bythebug</div>
+          <div class="story-role">India → McGill CS admit · Built this guide</div>
+        </div>
+      </div>
+      <div class="story-body">
+        <p>I was in my third year of a CS bachelor's in India and I had one goal: land a technical internship somewhere outside the country before I graduated. Not because I wanted to leave forever — because I knew that a single international internship on a resume changes the trajectory of every application that comes after it.</p>
+        <p>The first thing I learned is that <b>the programs nobody talks about are the ones with the best odds</b>. Everyone applies to Google. Almost nobody in India applies to IAESTE, or cold-emails a Max Planck lab in Germany, or finds an obscure co-op posting at a 50-person company in Toronto. The competition thins dramatically the moment you go off the beaten path.</p>
+        <p>The second thing I learned: <b>the visa is never the real blocker</b>. Companies that want you will figure out the visa. If a company is using the visa as a reason to not hire you, they're looking for a reason to not hire you. Focus on being good enough that the visa becomes a paperwork problem, not a decision.</p>
+        <p>My actual path: I applied to MITACS Globalink, got rejected the first year. Spent the next 8 months building something real, got one small research paper accepted at a workshop, and applied again. Got in. The 12 weeks in Canada were the most professionally formative of my degree — not because of what I learned technically, but because of what it proved: that I could show up in a new country, work with people who didn't know me, and deliver something that mattered.</p>
+        <p><b>If I could do it again:</b> Apply to 3× more programs. Cold email 5× more professors. Start 4 months earlier than feels necessary. The international internship market is not a lottery — it's a volume game you can tilt in your favor by doing more of the things that work.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  From India to the world — one offer letter at a time.
+  &nbsp;·&nbsp; Updated June 2025
+  &nbsp;·&nbsp; Part of <a href="https://bythebug.github.io/gradual/">gradual</a>
+  &nbsp;·&nbsp; By <a href="https://www.linkedin.com/in/bythebug" target="_blank" rel="noopener">bythebug</a>
+</footer>
+
+<script>
+document.getElementById('theme-btn').addEventListener('click', () => {
+  const html = document.documentElement;
+  const dark = html.getAttribute('data-theme') === 'dark';
+  html.setAttribute('data-theme', dark ? 'light' : 'dark');
+  document.getElementById('theme-btn').textContent = dark ? '🌙' : '☀️';
+});
+
+// Highlight active section nav item on scroll
+const sections = document.querySelectorAll('section[id]');
+const navItems = document.querySelectorAll('.snav-item');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navItems.forEach(n => n.classList.remove('active'));
+      const active = document.querySelector(`.snav-item[href="#${e.target.id}"]`);
+      if (active) active.classList.add('active');
+    }
+  });
+}, { rootMargin: '-30% 0px -60% 0px' });
+sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>
